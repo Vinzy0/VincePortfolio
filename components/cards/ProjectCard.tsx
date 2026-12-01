@@ -20,9 +20,6 @@ interface UnifiedProject {
 }
 
 function getProject(id: string): UnifiedProject | null {
-  if (id === "sapture") {
-    return { id: "sapture", isCurrent: true, ...PERSONA.currentlyBuilding };
-  }
   return PERSONA.projects.find((p) => p.id === id) ?? null;
 }
 

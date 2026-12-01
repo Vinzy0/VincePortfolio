@@ -13,13 +13,6 @@ const ALL_PROJECTS = [
     tags: p.tags as string[],
     isCurrent: false,
   })),
-  {
-    id: "sapture",
-    name: PERSONA.currentlyBuilding.name,
-    oneliner: PERSONA.currentlyBuilding.oneliner,
-    tags: PERSONA.currentlyBuilding.stack.slice(0, 2),
-    isCurrent: true,
-  },
 ];
 
 export default function ProjectList() {

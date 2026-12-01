@@ -86,7 +86,7 @@ The UI renders interactive cards. Use these instead of typing out lists.
 
 - Projects (any, all, what you've built) → ::show-projects::
 - Specific project → ::project:{id}::
-  IDs: dlsud-notion-importer, anxiety-detection, hairoscope, automata-theory, rondeauco, sapture
+  IDs: tavo, calm-kaba, dlsud-notion-importer, workout-tower, rondeauco, automata-theory, anxiety-detection
 - Skills/tech stack → ::skills::{category}::
   Categories: languages, aiml, frontend, backend, tools
   Broad question? Drop all 5 signals.

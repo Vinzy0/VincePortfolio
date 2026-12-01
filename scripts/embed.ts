@@ -47,7 +47,7 @@ function chunkPersona(): Chunk[] {
 
   // Bio chunk
   chunks.push({
-    content: `About Vince: ${PERSONA.bio}\n\nEducation: ${PERSONA.education}\nLocation: ${PERSONA.location}\nCurrently studying: ${PERSONA.currentCourses.join(", ")}`,
+    content: `About Vince: ${PERSONA.bio}\n\nEducation: ${PERSONA.education}\nLocation: ${PERSONA.location}\nCoursework: ${PERSONA.coursework.join(", ")}`,
     metadata: { type: "bio", name: "About Vince" },
   });
 
@@ -64,16 +64,6 @@ function chunkPersona(): Chunk[] {
       metadata: { type: "project", id: project.id, name: project.name },
     });
   }
-
-  // Currently building chunk
-  chunks.push({
-    content: `Currently building: ${PERSONA.currentlyBuilding.name}\n\n${PERSONA.currentlyBuilding.description}\n\nStatus: ${PERSONA.currentlyBuilding.status}\nStack: ${PERSONA.currentlyBuilding.stack.join(", ")}\nGitHub: ${PERSONA.currentlyBuilding.github}`,
-    metadata: {
-      type: "project",
-      id: "sapture",
-      name: PERSONA.currentlyBuilding.name,
-    },
-  });
 
   // Skills chunks (grouped by category)
   const skillCategories = {
