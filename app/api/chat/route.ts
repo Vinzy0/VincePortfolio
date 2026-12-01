@@ -144,7 +144,8 @@ export async function POST(req: NextRequest) {
     // ── Build Messages Array ──────────────────────────────────────────────
     const stream = await getClient().chat.completions.create({
       model: "deepseek/deepseek-v4-pro",
-      max_tokens: 512,
+      // Hidden reasoning tokens count toward this cap; at 512 some replies came back empty or cut off.
+      max_tokens: 2048,
       stream: true,
       messages: [
         // System prompt stays hardcoded (trusted)
