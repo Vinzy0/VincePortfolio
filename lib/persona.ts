@@ -66,7 +66,7 @@ export const PERSONA = {
     linkedin: "https://www.linkedin.com/in/vincentpedres/",
     chromeStore:
       "https://chromewebstore.google.com/detail/udscraper/jamijcijblckaaafclglengealiomidl",
-    resume: "https://drive.google.com/drive/folders/130CA09Ww5MITPgWMt7Q7IXhYcxzvf-rf?usp=sharing",
+    resume: "https://vince-portfolio-omega.vercel.app/Vince_Pedres_Resume.pdf",
   },
 
   projects: [
